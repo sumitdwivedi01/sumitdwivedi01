@@ -52,6 +52,9 @@
 ## 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://sumitdwivedi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel" alt="Sumit Dwivedi portfolio"/>
+  </a>
   <a href="https://linkedin.com/in/sumitdwivedi01">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
